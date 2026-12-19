@@ -1,0 +1,10 @@
+.local/
+build*/
+*.bin
+*.index*
+*.log
+*.exe
+*.o
+*.a
+.vscode/
+.idea/
